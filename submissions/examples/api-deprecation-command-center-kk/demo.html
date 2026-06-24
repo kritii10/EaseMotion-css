@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Deprecation Command Center Showcase</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="command-shell">
+      <section class="hero-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">API Deprecation Command Center Showcase</p>
+          <h1>Track endpoint sunsets, consumer adoption, and rollout risks in one CSS-only operational view.</h1>
+          <p class="hero-text">
+            This advanced showcase presents a structured lifecycle interface for
+            platform teams coordinating deprecation notices, staged migrations,
+            compatibility reviews, and downstream service cutovers.
+          </p>
+        </div>
+
+        <div class="hero-metrics" aria-label="Deprecation summary">
+          <article class="metric-card">
+            <span class="metric-label">Deprecated endpoints</span>
+            <strong>9</strong>
+          </article>
+          <article class="metric-card">
+            <span class="metric-label">Consumers migrated</span>
+            <strong>14 / 21</strong>
+          </article>
+          <article class="metric-card warning">
+            <span class="metric-label">High-risk blockers</span>
+            <strong>3</strong>
+          </article>
+          <article class="metric-card safe">
+            <span class="metric-label">Sunset window</span>
+            <strong>21 days</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard-grid">
+        <section class="surface endpoint-board" aria-labelledby="endpoint-title">
+          <header class="section-head">
+            <div>
+              <p class="section-kicker">Endpoint status</p>
+              <h2 id="endpoint-title">Deprecation board</h2>
+            </div>
+            <span class="status-pill live">Notice period active</span>
+          </header>
+
+          <div class="endpoint-grid">
+            <article class="endpoint-card critical">
+              <div class="card-top">
+                <span class="endpoint-group">Payments API</span>
+                <span class="status-pill deprecated">Deprecated</span>
+              </div>
+              <h3>/v1/charges</h3>
+              <p>Legacy billing endpoint scheduled for removal after merchant clients finish migrating to `/v2/invoices`.</p>
+              <div class="progress-track">
+                <span style="width: 72%"></span>
+              </div>
+              <ul class="detail-list">
+                <li>Consumers migrated: 5 of 7</li>
+                <li>Fallback: temporary proxy rewrite</li>
+                <li>Owner: Revenue Platform</li>
+              </ul>
+            </article>
+
+            <article class="endpoint-card watch">
+              <div class="card-top">
+                <span class="endpoint-group">Identity API</span>
+                <span class="status-pill migrating">Migrating</span>
+              </div>
+              <h3>/v1/session</h3>
+              <p>Older token issuance flow is being phased out in favor of structured session envelopes and tighter expiry rules.</p>
+              <div class="progress-track">
+                <span style="width: 58%"></span>
+              </div>
+              <ul class="detail-list">
+                <li>Consumers migrated: 3 of 5</li>
+                <li>Fallback: adapter compatibility layer</li>
+                <li>Owner: Auth Systems</li>
+              </ul>
+            </article>
+
+            <article class="endpoint-card alert">
+              <div class="card-top">
+                <span class="endpoint-group">Search API</span>
+                <span class="status-pill blocked">Blocked</span>
+              </div>
+              <h3>/v1/results</h3>
+              <p>Two partner apps still rely on unsupported pagination fields and require a response mapping update.</p>
+              <div class="progress-track">
+                <span style="width: 34%"></span>
+              </div>
+              <ul class="detail-list">
+                <li>Consumers migrated: 1 of 4</li>
+                <li>Fallback: version alias maintained</li>
+                <li>Owner: Discovery Infra</li>
+              </ul>
+            </article>
+
+            <article class="endpoint-card stable">
+              <div class="card-top">
+                <span class="endpoint-group">Webhook API</span>
+                <span class="status-pill review">Review</span>
+              </div>
+              <h3>/v1/events</h3>
+              <p>Signature verification is aligned, but partner documentation still needs a final approval pass before sunset email goes out.</p>
+              <div class="progress-track">
+                <span style="width: 83%"></span>
+              </div>
+              <ul class="detail-list">
+                <li>Consumers migrated: 5 of 5</li>
+                <li>Fallback: replay queue for 7 days</li>
+                <li>Owner: Integrations</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <aside class="surface side-column" aria-label="Deprecation details">
+          <section class="surface-panel impact-panel">
+            <header class="section-head compact">
+              <div>
+                <p class="section-kicker">Consumer impact</p>
+                <h2>Affected services</h2>
+              </div>
+            </header>
+
+            <div class="impact-list">
+              <article class="impact-item">
+                <span class="impact-tag high">High</span>
+                <h3>Merchant Console</h3>
+                <p>Still sending 28% of billing traffic through `/v1/charges`.</p>
+              </article>
+              <article class="impact-item">
+                <span class="impact-tag medium">Medium</span>
+                <h3>Partner Gateway</h3>
+                <p>Needs response mapping update for deprecated search pagination fields.</p>
+              </article>
+              <article class="impact-item">
+                <span class="impact-tag low">Low</span>
+                <h3>Internal Admin</h3>
+                <p>Already dual-running against v2, waiting only for final cleanup window.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="surface-panel risk-panel">
+            <header class="section-head compact">
+              <div>
+                <p class="section-kicker">Risk register</p>
+                <h2>Migration blockers</h2>
+              </div>
+            </header>
+
+            <article class="risk-item">
+              <h3>Partner schema drift</h3>
+              <p>Two external consumers still expect removed legacy response keys.</p>
+            </article>
+            <article class="risk-item">
+              <h3>Docs approval lag</h3>
+              <p>The final migration guide for auth consumers has not been published internally.</p>
+            </article>
+            <article class="risk-item">
+              <h3>Sunset communication timing</h3>
+              <p>Ops wants a staged notification sequence before traffic cutover becomes irreversible.</p>
+            </article>
+          </section>
+        </aside>
+      </section>
+
+      <section class="surface readiness-panel" aria-labelledby="readiness-title">
+        <header class="section-head">
+          <div>
+            <p class="section-kicker">Readiness matrix</p>
+            <h2 id="readiness-title">Consumer compatibility and migration state</h2>
+          </div>
+          <span class="status-pill neutral">21 total consumers</span>
+        </header>
+
+        <div class="matrix-table" role="table" aria-label="Compatibility matrix">
+          <div class="matrix-row matrix-head" role="row">
+            <span role="columnheader">Consumer</span>
+            <span role="columnheader">Payments API</span>
+            <span role="columnheader">Identity API</span>
+            <span role="columnheader">Search API</span>
+            <span role="columnheader">Webhook API</span>
+          </div>
+
+          <div class="matrix-row" role="row">
+            <span class="consumer-name" role="rowheader">Merchant Console</span>
+            <span class="matrix-state warn">Migrating</span>
+            <span class="matrix-state ok">Ready</span>
+            <span class="matrix-state ok">Ready</span>
+            <span class="matrix-state ok">Ready</span>
+          </div>
+
+          <div class="matrix-row" role="row">
+            <span class="consumer-name" role="rowheader">Partner Gateway</span>
+            <span class="matrix-state ok">Ready</span>
+            <span class="matrix-state ok">Ready</span>
+            <span class="matrix-state danger">Blocked</span>
+            <span class="matrix-state ok">Ready</span>
+          </div>
+
+          <div class="matrix-row" role="row">
+            <span class="consumer-name" role="rowheader">Mobile Wallet</span>
+            <span class="matrix-state warn">Testing</span>
+            <span class="matrix-state warn">Adapter</span>
+            <span class="matrix-state muted">N/A</span>
+            <span class="matrix-state ok">Ready</span>
+          </div>
+
+          <div class="matrix-row" role="row">
+            <span class="consumer-name" role="rowheader">Internal Admin</span>
+            <span class="matrix-state ok">Ready</span>
+            <span class="matrix-state ok">Ready</span>
+            <span class="matrix-state ok">Ready</span>
+            <span class="matrix-state warn">Review</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="bottom-grid">
+        <section class="surface timeline-panel" aria-labelledby="timeline-title">
+          <header class="section-head compact">
+            <div>
+              <p class="section-kicker">Sunset timeline</p>
+              <h2 id="timeline-title">Deprecation rollout phases</h2>
+            </div>
+          </header>
+
+          <ol class="timeline-list">
+            <li class="timeline-item done">
+              <span class="timeline-step">01</span>
+              <div>
+                <h3>Initial notice</h3>
+                <p>Publish deprecation banner and migration documentation across internal portals.</p>
+              </div>
+            </li>
+            <li class="timeline-item active">
+              <span class="timeline-step">02</span>
+              <div>
+                <h3>Dual-run monitoring</h3>
+                <p>Track consumers moving from legacy endpoints to supported versions.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-step">03</span>
+              <div>
+                <h3>Traffic cutoff</h3>
+                <p>Block fresh integrations on v1 while existing consumers complete migration.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-step">04</span>
+              <div>
+                <h3>Final sunset</h3>
+                <p>Remove routing, archive compatibility layer, and close the lifecycle window.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="surface usage-panel" aria-labelledby="usage-title">
+          <header class="section-head compact">
+            <div>
+              <p class="section-kicker">HTML usage</p>
+              <h2 id="usage-title">Basic structure</h2>
+            </div>
+          </header>
+
+          <pre><code>&lt;article class="endpoint-card critical"&gt;
+  &lt;div class="card-top"&gt;
+    &lt;span class="endpoint-group"&gt;Payments API&lt;/span&gt;
+    &lt;span class="status-pill deprecated"&gt;Deprecated&lt;/span&gt;
+  &lt;/div&gt;
+  &lt;h3&gt;/v1/charges&lt;/h3&gt;
+  &lt;p&gt;Legacy endpoint scheduled for removal.&lt;/p&gt;
+  &lt;div class="progress-track"&gt;
+    &lt;span style="width: 72%"&gt;&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/article&gt;</code></pre>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
