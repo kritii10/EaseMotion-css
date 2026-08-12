@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Legend Item Row</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="demo-shell">
+      <section class="demo-card">
+        <header class="hero">
+          <p class="eyebrow">Basic Legend Item Row</p>
+          <h1>Simple legend rows for charts, statuses, and report panels.</h1>
+          <p class="intro">
+            This CSS-only utility aligns a color marker, legend label,
+            supporting description, and optional count for compact data keys.
+          </p>
+        </header>
+
+        <section class="legend-panel" aria-label="Legend item row examples">
+          <div class="basic-legend-item-row">
+            <span class="legend-dot is-success" aria-hidden="true"></span>
+            <div class="legend-copy">
+              <strong>Completed</strong>
+              <p>Items that passed review successfully.</p>
+            </div>
+            <span class="legend-count">42</span>
+          </div>
+
+          <div class="basic-legend-item-row">
+            <span class="legend-dot is-warning" aria-hidden="true"></span>
+            <div class="legend-copy">
+              <strong>Needs attention</strong>
+              <p>Items waiting for updates or clarification.</p>
+            </div>
+            <span class="legend-count">08</span>
+          </div>
+
+          <div class="basic-legend-item-row">
+            <span class="legend-dot is-info" aria-hidden="true"></span>
+            <div class="legend-copy">
+              <strong>In progress</strong>
+              <p>Items currently being worked on.</p>
+            </div>
+            <span class="legend-count">15</span>
+          </div>
+        </section>
+
+        <section class="usage-card">
+          <p class="snippet-label">HTML Usage</p>
+          <pre><code>&lt;div class="basic-legend-item-row"&gt;
+  &lt;span class="legend-dot is-success" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;div class="legend-copy"&gt;
+    &lt;strong&gt;Completed&lt;/strong&gt;
+    &lt;p&gt;Items that passed review successfully.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;span class="legend-count"&gt;42&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
