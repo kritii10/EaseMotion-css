@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Time Stamp Row</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="demo-shell">
+      <section class="demo-card">
+        <header class="hero">
+          <p class="eyebrow">Basic Time Stamp Row</p>
+          <h1>Readable timestamp rows for feeds, logs, and updates.</h1>
+          <p class="intro">
+            This CSS-only utility aligns a short event summary with a right-side
+            time label, making activity lists and dashboard updates easier to scan.
+          </p>
+        </header>
+
+        <section class="activity-panel" aria-label="Timestamp row examples">
+          <div class="basic-time-stamp-row">
+            <div>
+              <strong>Project updated</strong>
+              <p>New files were added to the workspace.</p>
+            </div>
+            <time datetime="2026-08-12">Today</time>
+          </div>
+
+          <div class="basic-time-stamp-row">
+            <div>
+              <strong>Review requested</strong>
+              <p>The submission is ready for maintainer feedback.</p>
+            </div>
+            <time datetime="2026-08-11">Yesterday</time>
+          </div>
+
+          <div class="basic-time-stamp-row">
+            <div>
+              <strong>Build completed</strong>
+              <p>All checks finished without additional action.</p>
+            </div>
+            <time datetime="2026-08-10">2 days ago</time>
+          </div>
+        </section>
+
+        <section class="usage-card">
+          <p class="snippet-label">HTML Usage</p>
+          <pre><code>&lt;div class="basic-time-stamp-row"&gt;
+  &lt;div&gt;
+    &lt;strong&gt;Project updated&lt;/strong&gt;
+    &lt;p&gt;New files were added to the workspace.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;time datetime="2026-08-12"&gt;Today&lt;/time&gt;
+&lt;/div&gt;</code></pre>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
