@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Deadline Reminder Chip</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="demo-shell">
+      <section class="demo-card">
+        <header class="hero">
+          <p class="eyebrow">Basic Deadline Reminder Chip</p>
+          <h1>Simple deadline chips for task cards and planning dashboards.</h1>
+          <p class="intro">
+            A CSS-only reminder chip that makes due dates easy to scan in
+            project boards, assignment cards, event lists, and review queues.
+          </p>
+        </header>
+
+        <section class="task-list" aria-label="Deadline reminder chip examples">
+          <article class="task-row">
+            <div>
+              <strong>Submit project proposal</strong>
+              <p>Final review note is ready for maintainers.</p>
+            </div>
+            <span class="basic-deadline-chip is-today">
+              <span class="deadline-dot" aria-hidden="true"></span>
+              Due today
+            </span>
+          </article>
+
+          <article class="task-row">
+            <div>
+              <strong>Update onboarding guide</strong>
+              <p>Add screenshots and check responsive examples.</p>
+            </div>
+            <span class="basic-deadline-chip is-soon">
+              <span class="deadline-dot" aria-hidden="true"></span>
+              2 days left
+            </span>
+          </article>
+
+          <article class="task-row">
+            <div>
+              <strong>Archive old issue notes</strong>
+              <p>Move completed comments into the tracker.</p>
+            </div>
+            <span class="basic-deadline-chip is-overdue">
+              <span class="deadline-dot" aria-hidden="true"></span>
+              Overdue
+            </span>
+          </article>
+        </section>
+
+        <section class="usage-card">
+          <p class="snippet-label">HTML Usage</p>
+          <pre><code>&lt;span class="basic-deadline-chip is-today"&gt;
+  &lt;span class="deadline-dot" aria-hidden="true"&gt;&lt;/span&gt;
+  Due today
+&lt;/span&gt;</code></pre>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
