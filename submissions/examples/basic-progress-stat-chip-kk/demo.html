@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Progress Stat Chip</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="demo-shell">
+      <section class="demo-card">
+        <header class="hero">
+          <p class="eyebrow">Basic Progress Stat Chip</p>
+          <h1>Small dashboard chips for status, progress, and quick metrics.</h1>
+          <p class="intro">
+            A CSS-only chip pattern that combines a label, metric value, and
+            progress fill for compact analytics and profile summary sections.
+          </p>
+        </header>
+
+        <section class="chip-grid" aria-label="Progress stat chip examples">
+          <article class="basic-progress-stat-chip is-positive">
+            <span class="stat-label">Profile</span>
+            <strong>82%</strong>
+            <span class="stat-track" aria-hidden="true">
+              <span class="stat-fill" style="--value: 82%"></span>
+            </span>
+          </article>
+
+          <article class="basic-progress-stat-chip is-warning">
+            <span class="stat-label">Review</span>
+            <strong>46%</strong>
+            <span class="stat-track" aria-hidden="true">
+              <span class="stat-fill" style="--value: 46%"></span>
+            </span>
+          </article>
+
+          <article class="basic-progress-stat-chip is-info">
+            <span class="stat-label">Tasks</span>
+            <strong>64%</strong>
+            <span class="stat-track" aria-hidden="true">
+              <span class="stat-fill" style="--value: 64%"></span>
+            </span>
+          </article>
+        </section>
+
+        <section class="usage-card">
+          <p class="snippet-label">HTML Usage</p>
+          <pre><code>&lt;article class="basic-progress-stat-chip is-positive"&gt;
+  &lt;span class="stat-label"&gt;Profile&lt;/span&gt;
+  &lt;strong&gt;82%&lt;/strong&gt;
+  &lt;span class="stat-track" aria-hidden="true"&gt;
+    &lt;span class="stat-fill" style="--value: 82%"&gt;&lt;/span&gt;
+  &lt;/span&gt;
+&lt;/article&gt;</code></pre>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
