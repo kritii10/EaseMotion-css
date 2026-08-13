@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Contact Method Row</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="demo-shell">
+      <section class="demo-card">
+        <header class="hero">
+          <p class="eyebrow">Basic Contact Method Row</p>
+          <h1>Clean contact rows for account and profile settings.</h1>
+          <p class="intro">
+            A CSS-only row pattern for showing saved email, phone, and backup
+            contact methods with simple verification states.
+          </p>
+        </header>
+
+        <section class="contact-panel" aria-label="Contact method row examples">
+          <article class="basic-contact-method-row">
+            <span class="contact-icon" aria-hidden="true">@</span>
+            <div class="contact-copy">
+              <strong>Primary email</strong>
+              <p>kriti@example.com</p>
+            </div>
+            <span class="contact-state is-verified">Verified</span>
+          </article>
+
+          <article class="basic-contact-method-row">
+            <span class="contact-icon" aria-hidden="true">#</span>
+            <div class="contact-copy">
+              <strong>Phone number</strong>
+              <p>+91 98765 43210</p>
+            </div>
+            <span class="contact-state is-pending">Pending</span>
+          </article>
+
+          <article class="basic-contact-method-row">
+            <span class="contact-icon" aria-hidden="true">+</span>
+            <div class="contact-copy">
+              <strong>Backup contact</strong>
+              <p>Add another recovery method</p>
+            </div>
+            <span class="contact-state">Optional</span>
+          </article>
+        </section>
+
+        <section class="usage-card">
+          <p class="snippet-label">HTML Usage</p>
+          <pre><code>&lt;article class="basic-contact-method-row"&gt;
+  &lt;span class="contact-icon" aria-hidden="true"&gt;@&lt;/span&gt;
+  &lt;div class="contact-copy"&gt;
+    &lt;strong&gt;Primary email&lt;/strong&gt;
+    &lt;p&gt;kriti@example.com&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;span class="contact-state is-verified"&gt;Verified&lt;/span&gt;
+&lt;/article&gt;</code></pre>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
