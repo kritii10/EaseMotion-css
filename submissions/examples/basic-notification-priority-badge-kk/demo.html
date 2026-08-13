@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Notification Priority Badge</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="demo-shell">
+      <section class="demo-card">
+        <header class="hero">
+          <p class="eyebrow">Basic Notification Priority Badge</p>
+          <h1>Readable priority badges for notification-heavy interfaces.</h1>
+          <p class="intro">
+            A small CSS-only badge pattern that helps users scan inboxes,
+            dashboards, alerts, and review queues by importance.
+          </p>
+        </header>
+
+        <section class="notification-list" aria-label="Notification priority examples">
+          <article class="notification-row">
+            <div>
+              <strong>Payment verification failed</strong>
+              <p>Billing profile needs attention before renewal.</p>
+            </div>
+            <span class="basic-priority-badge priority-high">High</span>
+          </article>
+
+          <article class="notification-row">
+            <div>
+              <strong>Reviewer comment added</strong>
+              <p>A maintainer requested one small CSS adjustment.</p>
+            </div>
+            <span class="basic-priority-badge priority-medium">Medium</span>
+          </article>
+
+          <article class="notification-row">
+            <div>
+              <strong>Weekly summary ready</strong>
+              <p>Your workspace activity report is available.</p>
+            </div>
+            <span class="basic-priority-badge priority-low">Low</span>
+          </article>
+
+          <article class="notification-row">
+            <div>
+              <strong>Archived update</strong>
+              <p>This notification is kept for reference only.</p>
+            </div>
+            <span class="basic-priority-badge priority-neutral">Info</span>
+          </article>
+        </section>
+
+        <section class="usage-card">
+          <p class="snippet-label">HTML Usage</p>
+          <pre><code>&lt;span class="basic-priority-badge priority-high"&gt;High&lt;/span&gt;</code></pre>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
