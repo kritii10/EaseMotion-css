@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Audit Event Row</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="demo-shell">
+      <section class="demo-card">
+        <header class="hero">
+          <p class="eyebrow">Basic Audit Event Row</p>
+          <h1>Readable audit rows for admin activity and security logs.</h1>
+          <p class="intro">
+            A CSS-only row component for showing who changed something, what
+            happened, when it happened, and the event type.
+          </p>
+        </header>
+
+        <section class="audit-panel" aria-label="Audit event row examples">
+          <article class="basic-audit-event-row">
+            <span class="audit-avatar" aria-hidden="true">KR</span>
+            <div class="audit-copy">
+              <strong>Workspace role updated</strong>
+              <p>Kriti changed Aman from Viewer to Editor.</p>
+            </div>
+            <span class="audit-time">2m ago</span>
+            <span class="audit-state is-update">Update</span>
+          </article>
+
+          <article class="basic-audit-event-row">
+            <span class="audit-avatar" aria-hidden="true">AM</span>
+            <div class="audit-copy">
+              <strong>New API key created</strong>
+              <p>Aman generated a restricted integration key.</p>
+            </div>
+            <span class="audit-time">18m ago</span>
+            <span class="audit-state is-create">Create</span>
+          </article>
+
+          <article class="basic-audit-event-row">
+            <span class="audit-avatar" aria-hidden="true">SN</span>
+            <div class="audit-copy">
+              <strong>Recovery method removed</strong>
+              <p>Sneha removed a backup phone number from the account.</p>
+            </div>
+            <span class="audit-time">1h ago</span>
+            <span class="audit-state is-warning">Warning</span>
+          </article>
+        </section>
+
+        <section class="usage-card">
+          <p class="snippet-label">HTML Usage</p>
+          <pre><code>&lt;article class="basic-audit-event-row"&gt;
+  &lt;span class="audit-avatar" aria-hidden="true"&gt;KR&lt;/span&gt;
+  &lt;div class="audit-copy"&gt;
+    &lt;strong&gt;Workspace role updated&lt;/strong&gt;
+    &lt;p&gt;Kriti changed Aman from Viewer to Editor.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;span class="audit-time"&gt;2m ago&lt;/span&gt;
+  &lt;span class="audit-state is-update"&gt;Update&lt;/span&gt;
+&lt;/article&gt;</code></pre>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
