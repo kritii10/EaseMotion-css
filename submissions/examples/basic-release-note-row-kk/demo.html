@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Release Note Row</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="demo-shell">
+      <section class="demo-card">
+        <header class="hero">
+          <p class="eyebrow">Basic Release Note Row</p>
+          <h1>Readable update rows for changelogs and product release pages.</h1>
+          <p class="intro">
+            A CSS-only row component for showing release type, update summary,
+            helper copy, and publish date in changelog-style layouts.
+          </p>
+        </header>
+
+        <section class="release-panel" aria-label="Release note row examples">
+          <article class="basic-release-note-row">
+            <span class="release-mark is-feature" aria-hidden="true">F</span>
+            <div class="release-copy">
+              <strong>New dashboard filters</strong>
+              <p>Added saved views for faster analytics review.</p>
+            </div>
+            <span class="release-type is-feature">Feature</span>
+            <span class="release-date">Aug 13</span>
+          </article>
+
+          <article class="basic-release-note-row">
+            <span class="release-mark is-fix" aria-hidden="true">B</span>
+            <div class="release-copy">
+              <strong>Mobile layout fix</strong>
+              <p>Improved spacing for narrow documentation cards.</p>
+            </div>
+            <span class="release-type is-fix">Fix</span>
+            <span class="release-date">Aug 10</span>
+          </article>
+
+          <article class="basic-release-note-row">
+            <span class="release-mark is-improve" aria-hidden="true">I</span>
+            <div class="release-copy">
+              <strong>Faster page transitions</strong>
+              <p>Refined hover and fade timings across UI examples.</p>
+            </div>
+            <span class="release-type is-improve">Improve</span>
+            <span class="release-date">Aug 07</span>
+          </article>
+        </section>
+
+        <section class="usage-card">
+          <p class="snippet-label">HTML Usage</p>
+          <pre><code>&lt;article class="basic-release-note-row"&gt;
+  &lt;span class="release-mark is-feature" aria-hidden="true"&gt;F&lt;/span&gt;
+  &lt;div class="release-copy"&gt;
+    &lt;strong&gt;New dashboard filters&lt;/strong&gt;
+    &lt;p&gt;Added saved views for faster analytics review.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;span class="release-type is-feature"&gt;Feature&lt;/span&gt;
+  &lt;span class="release-date"&gt;Aug 13&lt;/span&gt;
+&lt;/article&gt;</code></pre>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
