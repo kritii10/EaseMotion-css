@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Storage Usage Row</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="demo-shell">
+      <section class="demo-card">
+        <header class="hero">
+          <p class="eyebrow">Basic Storage Usage Row</p>
+          <h1>Compact storage rows for usage and quota panels.</h1>
+          <p class="intro">
+            A CSS-only row component for showing storage categories, usage
+            progress, quota details, and capacity state in account dashboards.
+          </p>
+        </header>
+
+        <section class="storage-panel" aria-label="Storage usage row examples">
+          <article class="basic-storage-usage-row">
+            <span class="storage-icon is-safe" aria-hidden="true">IM</span>
+            <div class="storage-copy">
+              <strong>Images</strong>
+              <p>1.8 GB used from uploaded media files.</p>
+              <span class="storage-meter">
+                <span class="storage-fill is-safe"></span>
+              </span>
+            </div>
+            <span class="storage-value">36%</span>
+            <span class="storage-state is-safe">Healthy</span>
+          </article>
+
+          <article class="basic-storage-usage-row">
+            <span class="storage-icon is-watch" aria-hidden="true">VD</span>
+            <div class="storage-copy">
+              <strong>Videos</strong>
+              <p>6.4 GB used from project previews.</p>
+              <span class="storage-meter">
+                <span class="storage-fill is-watch"></span>
+              </span>
+            </div>
+            <span class="storage-value">68%</span>
+            <span class="storage-state is-watch">Watch</span>
+          </article>
+
+          <article class="basic-storage-usage-row">
+            <span class="storage-icon is-full" aria-hidden="true">BK</span>
+            <div class="storage-copy">
+              <strong>Backups</strong>
+              <p>9.1 GB used from automated snapshots.</p>
+              <span class="storage-meter">
+                <span class="storage-fill is-full"></span>
+              </span>
+            </div>
+            <span class="storage-value">91%</span>
+            <span class="storage-state is-full">Almost full</span>
+          </article>
+        </section>
+
+        <section class="usage-card">
+          <p class="snippet-label">HTML Usage</p>
+          <pre><code>&lt;article class="basic-storage-usage-row"&gt;
+  &lt;span class="storage-icon is-safe" aria-hidden="true"&gt;IM&lt;/span&gt;
+  &lt;div class="storage-copy"&gt;
+    &lt;strong&gt;Images&lt;/strong&gt;
+    &lt;p&gt;1.8 GB used from uploaded media files.&lt;/p&gt;
+    &lt;span class="storage-meter"&gt;
+      &lt;span class="storage-fill is-safe"&gt;&lt;/span&gt;
+    &lt;/span&gt;
+  &lt;/div&gt;
+  &lt;span class="storage-value"&gt;36%&lt;/span&gt;
+  &lt;span class="storage-state is-safe"&gt;Healthy&lt;/span&gt;
+&lt;/article&gt;</code></pre>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
